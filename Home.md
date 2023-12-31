@@ -1,0 +1,1 @@
+Use a long-term API token for PyPI auth. Make user name in Makefile PyPI push __token__. Don't bother involving Github or Github actions. Especially if only going to use an API token instead of the Trusted Publisher approach - what's the point? 
